@@ -1,0 +1,502 @@
+[
+  {
+    "tier": "1",
+    "no": 58,
+    "name": "卡蒂狗 (洗翠地區)",
+    "originalName": "Hisuian Growlithe",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "fire",
+      "rock"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/fire.png",
+      "https://leekduck.com/assets/img/types/rock.png"
+    ],
+    "cp": {
+      "min": 703,
+      "max": 755
+    },
+    "boostedCp": {
+      "min": 879,
+      "max": 944
+    },
+    "boostedWeathers": [
+      "sunny",
+      "partlycloudy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/sunny.png",
+      "https://leekduck.com/assets/img/weather/partlycloudy.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 436,
+    "name": "銅鏡怪",
+    "originalName": "Bronzor",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "steel",
+      "psychic"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/steel.png",
+      "https://leekduck.com/assets/img/types/psychic.png"
+    ],
+    "cp": {
+      "min": 305,
+      "max": 344
+    },
+    "boostedCp": {
+      "min": 381,
+      "max": 430
+    },
+    "boostedWeathers": [
+      "snowy",
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/snowy.png",
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 694,
+    "name": "傘電蜥",
+    "originalName": "Helioptile",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "electric",
+      "normal"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/electric.png",
+      "https://leekduck.com/assets/img/types/normal.png"
+    ],
+    "cp": {
+      "min": 489,
+      "max": 533
+    },
+    "boostedCp": {
+      "min": 612,
+      "max": 666
+    },
+    "boostedWeathers": [
+      "rainy",
+      "partlycloudy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/rainy.png",
+      "https://leekduck.com/assets/img/weather/partlycloudy.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 702,
+    "name": "咚咚鼠",
+    "originalName": "Dedenne",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "electric",
+      "fairy"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/electric.png",
+      "https://leekduck.com/assets/img/types/fairy.png"
+    ],
+    "cp": {
+      "min": 991,
+      "max": 1051
+    },
+    "boostedCp": {
+      "min": 1239,
+      "max": 1315
+    },
+    "boostedWeathers": [
+      "rainy",
+      "cloudy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/rainy.png",
+      "https://leekduck.com/assets/img/weather/cloudy.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 76,
+    "name": "隆隆岩 (阿羅拉地區)",
+    "originalName": "Alolan Golem",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "rock",
+      "electric"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/rock.png",
+      "https://leekduck.com/assets/img/types/electric.png"
+    ],
+    "cp": {
+      "min": 1608,
+      "max": 1685
+    },
+    "boostedCp": {
+      "min": 2010,
+      "max": 2106
+    },
+    "boostedWeathers": [
+      "partlycloudy",
+      "rainy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/partlycloudy.png",
+      "https://leekduck.com/assets/img/weather/rainy.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 82,
+    "name": "三合一磁怪",
+    "originalName": "Magneton",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/electric.png",
+      "https://leekduck.com/assets/img/types/steel.png"
+    ],
+    "cp": {
+      "min": 1348,
+      "max": 1420
+    },
+    "boostedCp": {
+      "min": 1686,
+      "max": 1775
+    },
+    "boostedWeathers": [
+      "rainy",
+      "snowy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/rainy.png",
+      "https://leekduck.com/assets/img/weather/snowy.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 105,
+    "name": "嘎啦嘎啦 (阿羅拉地區)",
+    "originalName": "Alolan Marowak",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "fire",
+      "ghost"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/fire.png",
+      "https://leekduck.com/assets/img/types/ghost.png"
+    ],
+    "cp": {
+      "min": 988,
+      "max": 1048
+    },
+    "boostedCp": {
+      "min": 1235,
+      "max": 1311
+    },
+    "boostedWeathers": [
+      "sunny",
+      "foggy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/sunny.png",
+      "https://leekduck.com/assets/img/weather/foggy.png"
+    ]
+  },
+  {
+    "tier": "5",
+    "no": 250,
+    "name": "鳳王",
+    "originalName": "Ho-Oh",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/fire.png",
+      "https://leekduck.com/assets/img/types/flying.png"
+    ],
+    "cp": {
+      "min": 2119,
+      "max": 2207
+    },
+    "boostedCp": {
+      "min": 2649,
+      "max": 2759
+    },
+    "boostedWeathers": [
+      "sunny",
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/sunny.png",
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  },
+  {
+    "tier": "mega",
+    "no": 227,
+    "name": "盔甲鳥 (Mega 盔甲鳥)",
+    "originalName": "Mega Skarmory",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "steel",
+      "flying"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/steel.png",
+      "https://leekduck.com/assets/img/types/flying.png"
+    ],
+    "cp": {
+      "min": 1139,
+      "max": 1204
+    },
+    "boostedCp": {
+      "min": 1424,
+      "max": 1506
+    },
+    "boostedWeathers": [
+      "snowy",
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/snowy.png",
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 147,
+    "name": "迷你龍",
+    "originalName": "Shadow Dratini",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "dragon"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/dragon.png"
+    ],
+    "cp": {
+      "min": 495,
+      "max": 574
+    },
+    "boostedCp": {
+      "min": 618,
+      "max": 717
+    },
+    "boostedWeathers": [
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 331,
+    "name": "刺球仙人掌",
+    "originalName": "Shadow Cacnea",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "grass"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/grass.png"
+    ],
+    "cp": {
+      "min": 618,
+      "max": 709
+    },
+    "boostedCp": {
+      "min": 773,
+      "max": 887
+    },
+    "boostedWeathers": [
+      "sunny"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/sunny.png"
+    ]
+  },
+  {
+    "tier": "1",
+    "no": 686,
+    "name": "好啦魷",
+    "originalName": "Shadow Inkay",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "dark",
+      "psychic"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/dark.png",
+      "https://leekduck.com/assets/img/types/psychic.png"
+    ],
+    "cp": {
+      "min": 453,
+      "max": 529
+    },
+    "boostedCp": {
+      "min": 567,
+      "max": 662
+    },
+    "boostedWeathers": [
+      "foggy",
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/foggy.png",
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 95,
+    "name": "大岩蛇",
+    "originalName": "Shadow Onix",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/rock.png",
+      "https://leekduck.com/assets/img/types/ground.png"
+    ],
+    "cp": {
+      "min": 541,
+      "max": 629
+    },
+    "boostedCp": {
+      "min": 677,
+      "max": 787
+    },
+    "boostedWeathers": [
+      "partlycloudy",
+      "sunny"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/partlycloudy.png",
+      "https://leekduck.com/assets/img/weather/sunny.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 131,
+    "name": "拉普拉斯",
+    "originalName": "Shadow Lapras",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "water",
+      "ice"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/water.png",
+      "https://leekduck.com/assets/img/types/ice.png"
+    ],
+    "cp": {
+      "min": 1377,
+      "max": 1509
+    },
+    "boostedCp": {
+      "min": 1721,
+      "max": 1886
+    },
+    "boostedWeathers": [
+      "rainy",
+      "snowy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/rainy.png",
+      "https://leekduck.com/assets/img/weather/snowy.png"
+    ]
+  },
+  {
+    "tier": "3",
+    "no": 234,
+    "name": "驚角鹿",
+    "originalName": "Shadow Stantler",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "normal"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/normal.png"
+    ],
+    "cp": {
+      "min": 1118,
+      "max": 1236
+    },
+    "boostedCp": {
+      "min": 1398,
+      "max": 1546
+    },
+    "boostedWeathers": [
+      "partlycloudy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/partlycloudy.png"
+    ]
+  },
+  {
+    "tier": "5",
+    "no": 483,
+    "name": "帝牙盧卡",
+    "originalName": "Shadow Dialga",
+    "imageUrl": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png",
+    "shinyAvailable": true,
+    "types": [
+      "steel",
+      "dragon"
+    ],
+    "typeUrls": [
+      "https://leekduck.com/assets/img/types/steel.png",
+      "https://leekduck.com/assets/img/types/dragon.png"
+    ],
+    "cp": {
+      "min": 2145,
+      "max": 2307
+    },
+    "boostedCp": {
+      "min": 2682,
+      "max": 2884
+    },
+    "boostedWeathers": [
+      "snowy",
+      "windy"
+    ],
+    "boostedWeatherUrls": [
+      "https://leekduck.com/assets/img/weather/snowy.png",
+      "https://leekduck.com/assets/img/weather/windy.png"
+    ]
+  }
+]
